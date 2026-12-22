@@ -6,14 +6,14 @@ goal: 30000
 deadline: December 31, 2026
 
 # When this is true, the site shows "About" and rounds the total down to the nearest $1,000.
-# Garrett chose to round for 2026. Set it to false for 2027, when the numbers will be exact.
-approximate: true
+# When it is false, the site shows the full number.
+approximate: false
 
 # Gifts and paid auction items that came through the Foundation's Stripe account.
 # Counted from December 10 to 22, 2026. Earlier gifts are in the old site's total below.
 online_gifts: 8961
 
-# Everything else. For 2026 this is the old site's total, the Old Bill's check, and gala payments made outside Stripe.
+# Everything else. For 2026 this is the old site's total, the Old Bill's check (counted as an even $7,000), and gala payments made outside Stripe.
 other_gifts: 28499
 
 students_helped: 5

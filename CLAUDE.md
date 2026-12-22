@@ -15,7 +15,7 @@ Staff edit it by asking Claude. Read this whole file before changing anything.
 1. Get the total from the Foundation's Stripe account, not the Teton Tutors account. Use successful charges since January 1 of the fund's year, minus refunds. Put it in `online_gifts`.
 2. Checks, Old Bill's, and event payments made outside Stripe go in `other_gifts`. Ask Garrett for this number. Never count a gift in both.
 3. For auction and art sales, count only what the Foundation keeps. Leave out the 3% card fee and the artist's share. Count an invoice only after it is paid.
-4. The 2026 total is rounded, because Garrett chose to round for that year. Start 2027 with exact numbers and set `approximate` to false.
+4. Garrett set the 2026 total at $37,460 on December 22, 2026. It counts the Old Bill's check as an even $7,000. Use exact numbers for 2027.
 5. Only totals belong here. Never add donor names or individual gifts.
 
 The donation link in Stripe takes one-time gifts only, so the site does not offer monthly giving. Add it back only after there is a monthly link.
