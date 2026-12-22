@@ -5,13 +5,16 @@ fund_name: 2026 Scholarship Fund
 goal: 30000
 deadline: December 31, 2026
 
-# Gifts made through Stripe.
-# NOTE: 20654 is the combined total copied from the old site on December 22, 2026.
-# Once Stripe is connected, replace it with the Stripe total and put the rest in other_gifts.
-online_gifts: 20654
+# When this is true, the site shows "About" and rounds the total down to the nearest $1,000.
+# Garrett chose to round for 2026. Set it to false for 2027, when the numbers will be exact.
+approximate: true
 
-# Checks, Old Bill's, event payments, and anything else that did not go through Stripe.
-other_gifts: 0
+# Gifts and paid auction items that came through the Foundation's Stripe account.
+# Counted from December 10 to 22, 2026. Earlier gifts are in the old site's total below.
+online_gifts: 8961
+
+# Everything else. For 2026 this is the old site's total, the Old Bill's check, and gala payments made outside Stripe.
+other_gifts: 28499
 
 students_helped: 5
 
