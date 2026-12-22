@@ -34,17 +34,6 @@ permalink: /donate
 </section>
 
 <section class="tint">
-  <div class="wrap">
-    <h2>Here's what a monthly gift does.</h2>
-    <ul class="gifts monthly">
-      {%- for t in site.data.giving.monthly %}
-      <li><strong>{% include money.html n=t.amount %} <span>a month</span></strong><p>{{ t.text }}</p></li>
-      {%- endfor %}
-    </ul>
-  </div>
-</section>
-
-<section>
   <div class="wrap two">
     <div>
       <h2>You can also give by check or bank transfer.</h2>

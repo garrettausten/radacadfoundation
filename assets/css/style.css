@@ -110,10 +110,6 @@ summary { font: 600 1.25rem/1.3 var(--head); color: var(--navy); padding: 16px 0
 .gifts li { border-top: 3px solid var(--teal); padding-top: 14px; }
 .gifts strong { font: 600 2.4rem/1.1 var(--head); color: var(--navy); }
 .gifts p { margin: 8px 0 0; }
-.gifts.monthly { margin-bottom: 0; }
-.gifts.monthly li { border-color: var(--purple); }
-.gifts.monthly strong { font-size: 1.8rem; }
-.gifts span { font: 400 1rem var(--body); }
 
 .range img { width: 100%; height: clamp(180px, 26vw, 340px); object-fit: cover; object-position: center 42%; }
 .site-footer { background: #072a49; color: #dfe8ef; padding: 48px 0 24px; }
