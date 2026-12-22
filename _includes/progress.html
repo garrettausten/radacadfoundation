@@ -1,0 +1,10 @@
+{%- assign g = site.data.giving -%}
+{%- assign raised = g.online_gifts | plus: g.other_gifts -%}
+{%- assign left = g.goal | minus: raised -%}
+{%- assign pct = raised | times: 100 | divided_by: g.goal -%}
+{%- assign bar = pct -%}{%- if pct > 100 -%}{%- assign bar = 100 -%}{%- endif -%}
+<div class="progress">
+  <p class="raised"><strong>{% include money.html n=raised %}</strong> raised of our {% include money.html n=g.goal %} goal</p>
+  <div class="track" role="img" aria-label="{{ pct }} percent of the goal has been raised"><span style="width:{{ bar }}%"></span></div>
+  <p class="left">{% if left > 0 %}We still need {% include money.html n=left %} by {{ g.deadline }}.{% else %}We've reached our goal for the {{ g.fund_name }}. Every new gift pays for more scholarships.{% endif %}</p>
+</div>

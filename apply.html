@@ -1,0 +1,93 @@
+---
+layout: default
+title: Apply for a Scholarship
+description: Download the need-based or JHSC merit scholarship application for Radical Minds Academy in Jackson, Wyoming, and upload it here.
+permalink: /apply
+script: apply.js
+---
+<section class="page-head">
+  <div class="wrap">
+    <h1>Apply for a scholarship.</h1>
+    <p class="lead">Pick the scholarship that fits your family. If you're not sure, call me at <a href="tel:{{ site.phone_link }}">{{ site.phone }}</a>. I'm happy to talk it through before you apply.</p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Step 1: Download your application.</h2>
+    <div class="two">
+      <article class="need">
+        <h3>Need-based scholarship</h3>
+        <p>If your household income is below 80% of the Teton County median family income (MFI), you get 20% off your RadAcad membership. If it's between 80% and 120%, you get 10% off.</p>
+        <p>You'll need to include income documentation. The committee doesn't have to review these two discounts.</p>
+        <p>If you need more help, use the same application. The committee awards additional aid based on financial need.</p>
+        <p class="end"><a class="btn" href="{% unless site.pdf_base contains '://' %}{{ site.baseurl }}{% endunless %}{{ site.pdf_base }}/{{ site.need_pdf }}">Download the need-based application (PDF)</a></p>
+      </article>
+      <article class="merit">
+        <h3>JHSC merit scholarship</h3>
+        <p>Your student has to be an active member of the Jackson Hole Ski &amp; Snowboard Club. We're looking for kids who do well in school and in their sport.</p>
+        <p>First place gets 50% off a RadAcad membership, and second place gets 25% off. Middle school and high school students are in separate divisions.</p>
+        <p class="end"><a class="btn" href="{% unless site.pdf_base contains '://' %}{{ site.baseurl }}{% endunless %}{{ site.pdf_base }}/{{ site.jhsc_pdf }}">Download the JHSC merit application (PDF)</a></p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="tint">
+  <div class="wrap narrow">
+    <h2>Step 2: Gather your materials.</h2>
+    <ul class="checks">
+      <li>You need the completed application, including your student's answers and the parent or guardian statement.</li>
+      <li>You need your student's most recent transcript or report card.</li>
+      <li>You need income documentation if you're applying for the need-based scholarship.</li>
+      <li>You can include up to two letters of recommendation from a teacher, coach, or mentor. These are optional.</li>
+    </ul>
+    <p>Please combine the application, the answers, and the parent statement into one PDF if you can.</p>
+  </div>
+</section>
+
+<section id="submit">
+  <div class="wrap narrow">
+    <h2>Step 3: Send it to us.</h2>
+    {%- if site.google_script_url == "" %}
+    <p class="alert">This form isn't turned on yet. Please email your application to <a href="mailto:{{ site.email }}">{{ site.email }}</a>.</p>
+    {%- endif %}
+    <form id="application" data-endpoint="{{ site.google_script_url }}" data-email="{{ site.email }}" novalidate>
+      <fieldset>
+        <legend>Which scholarship are you applying for?</legend>
+        <label class="pick"><input type="radio" name="scholarship" value="Need-based" required> Need-based</label>
+        <label class="pick"><input type="radio" name="scholarship" value="JHSC merit"> JHSC merit</label>
+        <label class="pick"><input type="radio" name="scholarship" value="Both"> Both</label>
+      </fieldset>
+      <div class="row">
+        <label>Student's first name <input name="student_first" required maxlength="80"></label>
+        <label>Student's last name <input name="student_last" required maxlength="80"></label>
+      </div>
+      <div class="row">
+        <label>Parent's first name <input name="parent_first" autocomplete="given-name" required maxlength="80"></label>
+        <label>Parent's last name <input name="parent_last" autocomplete="family-name" required maxlength="80"></label>
+      </div>
+      <div class="row">
+        <label>Parent's email <input name="parent_email" type="email" autocomplete="email" required maxlength="120"></label>
+        <label>Student's email (optional) <input name="student_email" type="email" maxlength="120"></label>
+      </div>
+      <label>Your files <input name="files" type="file" multiple required accept=".pdf,.doc,.docx,.jpg,.jpeg,.png" aria-describedby="file-help"></label>
+      <p id="file-help" class="help">You can choose more than one file. We take PDFs, Word documents, and photos, up to 20 MB in total.</p>
+      <label class="pick"><input type="checkbox" name="newsletter" value="yes"> Send me news and updates.</label>
+      <input class="hp" name="company" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <button class="btn" type="submit">Send my application</button>
+      <p class="status" role="status" aria-live="polite"></p>
+    </form>
+  </div>
+</section>
+
+<section class="tint">
+  <div class="wrap narrow">
+    <h2>Here are some common questions.</h2>
+    <details><summary>What do the scholarships pay for?</summary><p>The 10% and 20% discounts and the JHSC merit awards come off your RadAcad membership. Additional aid from the committee can also go toward classes, one-on-one teaching, or online school. We don't fund summer camps or after-school clubs.</p></details>
+    <details><summary>Can I combine a scholarship with other funding?</summary><p>Yes, you can. The need-based and JHSC scholarships can be combined, and you can use them alongside Wyoming ESA funds.</p></details>
+    <details><summary>When is the deadline?</summary><p>We announce deadlines each spring. Email me at <a href="mailto:{{ site.email }}">{{ site.email }}</a> if you'd like to know the current one.</p></details>
+    <details><summary>Do I have to apply again every year?</summary><p>Yes, you do. Awards are for one year, and they don't renew automatically.</p></details>
+    <details><summary>Who decides?</summary><p>If you qualify for the 10% or 20% discount, it's based on your income documentation. Our scholarship committee decides everything else.</p></details>
+  </div>
+</section>

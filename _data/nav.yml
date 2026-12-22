@@ -1,0 +1,4 @@
+# The main menu.
+- { title: Home, url: / }
+- { title: Apply, url: /apply }
+- { title: Donate, url: /donate }

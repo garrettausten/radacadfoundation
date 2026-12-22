@@ -1,0 +1,32 @@
+# The giving total. This is the only place to change it.
+# The site adds online_gifts and other_gifts together, then works out the
+# percentage and the amount left. Use whole dollars with no commas.
+fund_name: 2026 Scholarship Fund
+goal: 30000
+deadline: December 31, 2026
+
+# Gifts made through Stripe.
+# NOTE: 20654 is the combined total copied from the old site on December 22, 2026.
+# Once Stripe is connected, replace it with the Stripe total and put the rest in other_gifts.
+online_gifts: 20654
+
+# Checks, Old Bill's, event payments, and anything else that did not go through Stripe.
+other_gifts: 0
+
+students_helped: 5
+
+one_time:
+  - { amount: 50, text: "This helps pay for one student's books, art supplies, or robotics parts." }
+  - { amount: 157, text: "This pays for about one hour of one-on-one tutoring." }
+  - { amount: 490, text: "This pays for one month of a small group class." }
+  - { amount: 1200, text: "This pays for one month of an Independent Membership." }
+  - { amount: 2650, text: "This pays for one month of a Full Membership, which includes coaching, PE, and field trips." }
+  - { amount: 7000, text: "This is about the size of one Wyoming ESA. It can close the gap for a student who couldn't come otherwise." }
+
+monthly:
+  - { amount: 25, text: "This helps pay for materials." }
+  - { amount: 50, text: "This keeps one student stocked with books and supplies." }
+  - { amount: 157, text: "This pays for about an hour of tutoring each month." }
+  - { amount: 490, text: "This keeps one student in a small group class." }
+  - { amount: 1200, text: "This covers one student's Independent Membership." }
+  - { amount: 2650, text: "This covers one student's Full Membership." }

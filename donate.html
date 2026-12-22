@@ -1,0 +1,60 @@
+---
+layout: default
+title: Donate
+description: Your gift to the RadAcad Foundation pays for scholarships at Radical Minds Academy in Jackson, Wyoming. See what each amount covers.
+permalink: /donate
+---
+<section class="page-head deep">
+  <div class="wrap two">
+    <div>
+      <h1>Help send a kid to RadAcad.</h1>
+      <p class="lead">Your gift pays for scholarships for students who need a different kind of school.</p>
+      <p><a class="btn" href="{{ site.donate_url }}">Donate now</a></p>
+      <p class="help">You'll pay securely through Stripe.</p>
+    </div>
+    <div>
+      <h2 class="small">{{ site.data.giving.fund_name }}</h2>
+      {% include progress.html %}
+      <p>We've helped {{ site.data.giving.students_helped }} students so far.</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Here's what a gift pays for.</h2>
+    <p>These amounts come from what RadAcad actually charges. You can use them as a guide.</p>
+    <ul class="gifts">
+      {%- for t in site.data.giving.one_time %}
+      <li><strong>{% include money.html n=t.amount %}</strong><p>{{ t.text }}</p></li>
+      {%- endfor %}
+    </ul>
+    <p><a class="btn" href="{{ site.donate_url }}">Donate now</a></p>
+  </div>
+</section>
+
+<section class="tint">
+  <div class="wrap">
+    <h2>Here's what a monthly gift does.</h2>
+    <ul class="gifts monthly">
+      {%- for t in site.data.giving.monthly %}
+      <li><strong>{% include money.html n=t.amount %} <span>a month</span></strong><p>{{ t.text }}</p></li>
+      {%- endfor %}
+    </ul>
+  </div>
+</section>
+
+<section>
+  <div class="wrap two">
+    <div>
+      <h2>You can also give by check or bank transfer.</h2>
+      <p>Checks can be mailed to the RadAcad Foundation at {{ site.address_line1 }}, {{ site.address_line2 }}.</p>
+      <p>For a bank transfer or a larger gift, email me at <a href="mailto:{{ site.email }}">{{ site.email }}</a>.</p>
+    </div>
+    <div>
+      <h2>Your gift may be tax-deductible.</h2>
+      <p>The RadAcad Foundation is a registered 501(c)(3) nonprofit. Our EIN is {{ site.ein }}. Donations are tax-deductible to the extent allowed by law.</p>
+      <p>If you give online, you'll get a receipt by email for your records.</p>
+    </div>
+  </div>
+</section>

@@ -1,0 +1,35 @@
+title: RadAcad Foundation
+description: The RadAcad Foundation gives need-based and merit scholarships to students at Radical Minds Academy in Jackson, Wyoming.
+url: https://radacadfoundation.org
+
+# While the site is a preview at garrettausten.github.io/radacadfoundation, baseurl is set.
+# At launch on radacadfoundation.org, change it to "". That also lets Google index the site.
+baseurl: "/radacadfoundation"
+
+# Contact details used on every page.
+email: garrett.austen@radacadfoundation.org
+phone: (307) 200-8928
+phone_link: "3072008928"
+address_line1: PO Box 12266
+address_line2: Jackson, WY 83002
+ein: 41-2813285
+
+# Links
+academy_url: https://www.radicalmindsacademy.org
+donate_url: https://buy.stripe.com/00w4gy54q9YqfM27O36Vq01
+
+# The two application PDFs. They still load from the Squarespace site.
+# Before launch, put both PDFs in the "s" folder and change pdf_base to "/s".
+pdf_base: https://radacadfoundation.org/s
+need_pdf: RadAcad_NeedBased_Scholarship_Application.pdf
+jhsc_pdf: RadAcad_JHSC_Scholarship_Application.pdf
+
+# The Google Apps Script web app that receives applications.
+# Paste its /exec address here after deploying apps-script/Code.gs (see apps-script/README.md).
+# While it is empty, the form sends nothing and tells families to email instead.
+google_script_url: ""
+
+exclude:
+  - CLAUDE.md
+  - README.md
+  - apps-script

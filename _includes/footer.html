@@ -1,0 +1,22 @@
+<div class="range"><img src="{{ site.baseurl }}/assets/img/teton-range.jpg" width="1200" height="800" loading="lazy" alt="The Teton Range reflected in still water near Jackson, Wyoming"></div>
+<footer class="site-footer">
+  <div class="wrap">
+    <div>
+      <p class="name">RadAcad Foundation</p>
+      <p>We're a registered 501(c)(3) nonprofit. Our EIN is {{ site.ein }}. Donations are tax-deductible to the extent allowed by law.</p>
+    </div>
+    <nav aria-label="Footer">
+      <a href="{{ site.baseurl }}/#scholarships">Scholarships we offer</a>
+      <a href="{{ site.baseurl }}/apply">Apply for a scholarship</a>
+      <a href="{{ site.baseurl }}/donate">Donate</a>
+      <a href="{{ site.baseurl }}/#about">About the Foundation</a>
+      <a href="{{ site.academy_url }}">Radical Minds Academy</a>
+    </nav>
+    <address>
+      <a href="mailto:{{ site.email }}">{{ site.email }}</a>
+      <a href="tel:{{ site.phone_link }}">{{ site.phone }}</a>
+      <span>{{ site.address_line1 }}<br>{{ site.address_line2 }}</span>
+    </address>
+  </div>
+  <p class="wrap fine">© {{ site.time | date: "%Y" }} RadAcad Foundation</p>
+</footer>

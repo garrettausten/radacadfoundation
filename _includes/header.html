@@ -1,0 +1,10 @@
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="{{ site.baseurl }}/"><img src="{{ site.baseurl }}/assets/img/radacad-foundation-logo.png" width="720" height="294" alt="RadAcad Foundation home"></a>
+    <nav aria-label="Main">
+      {%- for item in site.data.nav %}
+      <a href="{{ site.baseurl }}{{ item.url }}"{% if page.permalink == item.url %} aria-current="page"{% endif %}>{{ item.title }}</a>
+      {%- endfor %}
+    </nav>
+  </div>
+</header>
